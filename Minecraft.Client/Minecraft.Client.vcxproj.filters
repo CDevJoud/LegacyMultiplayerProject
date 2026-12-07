@@ -2271,6 +2271,36 @@
     <ClInclude Include="Windows64\Windows64_KeyboardInput.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Render\inc\CompiledShaders.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Render\inc\Profiler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Render\inc\Renderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Render\inc\headers.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Storage\inc\STO_SaveGame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Storage\inc\STO_DLC.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Storage\inc\STO_Main.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\inc\_extraX64.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Render\src\stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Windows64\4JLibs\src\Render\src\stb_image_write.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="stdafx.cpp">
@@ -3935,20 +3965,44 @@
     <ClCompile Include="Windows64\Windows64_KeyboardInput.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Input\4J_Input.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Render\src\4J_Render.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Render\src\RendererCBuff.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Render\src\RendererVertex.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Render\src\RendererCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Render\src\RendererMatrix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Render\src\RendererState.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Render\src\RendererTexture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Storage\src\4J_Storage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Storage\src\STO_SaveGame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Storage\src\STO_DLC.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Windows64\4JLibs\src\Storage\src\STO_Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <Library Include="Windows64\4JLibs\libs\4J_Render_PC.lib">
-      <Filter>Windows64\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="Windows64\4JLibs\libs\4J_Render_PC_d.lib">
-      <Filter>Windows64\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="Windows64\4JLibs\libs\4J_Input.lib">
-      <Filter>Windows64\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="Windows64\4JLibs\libs\4J_Input_d.lib">
-      <Filter>Windows64\4JLibs\libs</Filter>
-    </Library>
     <Library Include="Windows64\Iggy\lib\iggy_w64.lib">
       <Filter>Windows64\Iggy\lib</Filter>
     </Library>
@@ -3957,12 +4011,6 @@
     </Library>
     <Library Include="Windows64\Iggy\lib\iggyperfmon_w64.lib">
       <Filter>Windows64\Iggy\lib</Filter>
-    </Library>
-    <Library Include="Windows64\4JLibs\libs\4J_Storage.lib">
-      <Filter>Windows64\4JLibs\libs</Filter>
-    </Library>
-    <Library Include="Windows64\4JLibs\libs\4J_Storage_d.lib">
-      <Filter>Windows64\4JLibs\libs</Filter>
     </Library>
   </ItemGroup>
   <ItemGroup>
